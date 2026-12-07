@@ -46,6 +46,10 @@ Multi-Language Programming Learning Platform.
 ⭐ Always learning | Always building | Always improving!
 
 
-## 🏅 SWOC Contributor
+## 🏅 SWOC Season 7 Contributor
 
-![SWOC Contributor Badge](Screenshot_20261203_222241.jpg)
+I am proud to be a contributor of Social Winter of Code (SWOC) Season 7.
+
+![SWOC Season 7 Badge](swoc-season7-badge-kabinaya-it.png)
+
+⭐ Learning | Contributing | Building Open Source Projects
